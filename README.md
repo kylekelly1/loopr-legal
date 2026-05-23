@@ -1,0 +1,2 @@
+# loopr-legal
+Privacy Policy
